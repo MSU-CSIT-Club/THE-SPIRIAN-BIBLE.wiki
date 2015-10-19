@@ -1,4 +1,4 @@
-Hello! Congratulations! You have found the new hiding place of the REAL Spire project. From now on, as impractical as this may sound, I would prefer we use THIS WIKI as the source of the project since it is easier for me to edit. 
+Hello! Congratulations! You have found the new hiding place of the REAL Spire project. From now on, as impractical as this may sound, I would prefer we use THIS WIKI as the source of the project since it is easier for me to edit, though it is displaying some bullets and other things wrong. 
 
 Thanks! Here is the latest update (nearly EVERYTHING was changed, so read CAREFULLY):
 
