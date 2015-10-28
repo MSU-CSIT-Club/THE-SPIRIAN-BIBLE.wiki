@@ -3,7 +3,7 @@ Hello! Congratulations! You have found the new hiding place of the REAL Spire pr
 Thanks! Here is the latest update (nearly EVERYTHING was changed, so read CAREFULLY):
 
 
-15\10-18U (Alpha)
+15\10-28W (Alpha)
 ***WARNING: ALL CONTENT SUBJECT TO CONSTANT CHANGE***
 - Bracketed items also mean that content will change soon.
 
@@ -26,7 +26,7 @@ The universal app for iPhone, Android and web browser.
 HOME SCREEN BASICS (on iPhone/Android/browser):
 - GraphCal™: the revolutionary calendar UI of the future. Your device will signal you when an event is minutes ahead, so you don’t need to check every time. 
 - GraphShare™: Share your schedule with friends instantly. You can choose whether to show specifically what your up to at a specific point in time (“Naked”) or choose just to show "busy" at that point in time (“Personal”).
-- EventTabs™: filter your events shown on your screen with EventTabs and find new tabs from Spire or other websites (with pages containing calendar events) in the TabStore™ to add to your list to organize events you want to attend in the future. Your profile icon in the bottom left hand corner of the screen shows all of your important events and more if you want it to show everything you need in your future (or past). 
+- EventTabs™: filter your events shown on your screen with EventTabs and find new tabs from Spire or other websites (with pages containing calendar events) in the TabStore™ to add to your list to organize events you want to attend in the future. Tabs that are from apps will show up as the actual app icon. Your profile icon in the bottom left hand corner of the screen shows all of your important events and more if you want it to show everything you need in your future (or past). 
 - HoloGrams™: the light-textured events that glow in the future on your graph. Holograms are inserted based on your interests and other data Spire has collected about you. You can hold down a hologram to stick it to your graph and let the app know you will be attending that event.
 - Websites that have isolated calendar events on their own will have the ability to all show up on your graph through a customizable tab.
 - To access your past (with your FB and Twitter posts/events), you would simply need to put in a pin each time you open your past without having to individually log into your separate apps. 
@@ -41,7 +41,8 @@ GETTING AROUND:
 - Instead of scrolling, put your thumb atop the SMTWTFS bar and slide it at a certain speed to scroll through specific far-away dates instantly. Pull your thumb all the way to the ends to rapidly scroll through months and years. It will show you "April, May, 2015, 2016" etc in the background so you know where your scrolling. To return to this week (in “week” form) swipe left and right simultaneously on the SMTWTFS bar or double tap your today column.
 - When having the Spire tab on, (and ALL of your other tabs selected), you will have an extremely cluttered graph (almost to the point of not being able to see your most important events)! To help with this, simply hold down your picture"""" until you see a slide bar and then slide it left or right to overlap the mishmash of events to help select a specific one you need to see. Or you can go to the Spire menu and press [some uninvented button] to view everything going on on the selected day on one super column.
 - The graph would show the same color for today beyond 12am of the next day, since you may choose to go to sleep at 2am (for TODAY, NOT tomorrow. To see the actual time for tomorrow, you would go into settings and select "show 24 hours" to see BOTH today past tomorrow's 12am AND beyond 12am of tomorrow itself).
-- 
+- While on the menu, you can scroll down with flicks instead of having to scroll-drag with.
+-On mobile, in the menu, the items take up half the screen; the other half is for descriptions of each item. (Also, for the company's convenience, surveys will sometimes show up here at the bottom). 
 
 KEY HOME SCREEN & SYSTEM FUNCTIONS:
 - AppAbducter™: the system would "abduct" your Google, Facebook, and any other app events onto the your graph instantaneously (but it would ask for your permission first).
@@ -71,6 +72,7 @@ ADVANCED FUNCTIONS / AMENITIES & DESIGN:
 - The whole app is also alien themed when it comes to system mascots; so expect to see icons relating to UFOs and space what not.
 - Messages and other notifications show system boxes with a pixel-blur effect instead of a fade-away. 
 - The system uses exact square increments to show graphics on the screen such as the tabs and menu bar. (The screen ratio would be approximately, for example, 6x11 if using a smartphone.)
+- A "quote of the day” greets you upon logging in/loading the app.
 - 
 
 ____________
@@ -87,14 +89,18 @@ SYSTEM FUNCTIONS:
 - ThrashPool™: the app to view notes, text messages, or just about anything text related in a single shot! In the Pool tab, content boxes bleed through each other and you can select/search for a text document (just like in GraphCal) and it tells you stuff about it and what app it's in. There is a default tab for “notes”, for example, already in this app (since it's technically the notes app). ThrashPool is also the search tool for the entire OS.
 - Spire would even show you system update times in a tab on your graph and even system update/error history info in the past for your convenience and troubleshooting.
 - To see the app menu, [click the home button] for it to drop down. Your most frequently used apps are shown bigger at the bottom of the screen and fly backwards (like the Star Wars story intro effect) into smaller icons, representing the apps you use less.
-- A fidget app that you play with and press random buttons to relieve stress. When you open it up each time, you'll see something new to play with.
+- DigiFijj™: A fidget app that you play with and press random buttons to relieve stress. When you open it up each time, you'll see something new to play with.
+- ______™: the web browser that uses your history as the tabs! By tapping “new stream” in the corner of the app, you can have multiple streams of tabs to simply click and go back a page without the use of a “back“ button. You can also go into its settings and use just the “back” button if you don’t want to see your recent history in the streams. A stream might look like this: “[ Google search this > Wikipedia > Apple cinnamon pancakes > ]”. You can also use the webpage icons instead of the link name so conserve space on your streams.
+- For games, the system would be affiliated with Nintendo related apps and games that you could download from the store.
+- There will be a theme section in the app store where you can download display themes (even themes that look like a previous version of the OS) (similar to a bullet mentioned above).
+- SpireFly™: the communication app where you can [text your friends]. (Or the App Store?)
+- [SpireFly] also has an onboard "halt" button while typing a message to let your active friend(s) know you are still typing.
 - 
 
 ____________
 ____________
 UNSURE FUNCTIONS (require more research/not developed entirely):
-- In "month" form, view the ____.
-- SpireFly™: the communication app where you can [text your friends]. 
+- In "month" form, view the calendar in normal weeks and days. .
 - An essay formatting app that writes the essay, and you just put in the information/draft!
 -
 
