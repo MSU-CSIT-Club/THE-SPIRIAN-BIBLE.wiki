@@ -3,7 +3,7 @@ Hello! Congratulations! You have found the new hiding place of the REAL Spire pr
 Thanks! Here is the latest update (nearly EVERYTHING was changed, so read CAREFULLY):
 
 
-15\10-28W (Alpha)
+15\11-1U (Alpha)
 ***WARNING: ALL CONTENT SUBJECT TO CONSTANT CHANGE***
 - Bracketed items also mean that content will change soon.
 
@@ -26,23 +26,26 @@ The universal app for iPhone, Android and web browser.
 HOME SCREEN BASICS (on iPhone/Android/browser):
 - GraphCal™: the revolutionary calendar UI of the future. Your device will signal you when an event is minutes ahead, so you don’t need to check every time. 
 - GraphShare™: Share your schedule with friends instantly. You can choose whether to show specifically what your up to at a specific point in time (“Naked”) or choose just to show "busy" at that point in time (“Personal”).
-- EventTabs™: filter your events shown on your screen with EventTabs and find new tabs from Spire or other websites (with pages containing calendar events) in the TabStore™ to add to your list to organize events you want to attend in the future. Tabs that are from apps will show up as the actual app icon. Your profile icon in the bottom left hand corner of the screen shows all of your important events and more if you want it to show everything you need in your future (or past). 
+- EventTabs™: filter your events shown on your screen with EventTabs and find new tabs from Spire or other websites (with pages containing calendar events) in the TabStore™ to add to your list to organize events you want to attend in the future. Tabs that are from apps will show up as the actual app icon, and webpages will appear either as the webpage icon or plain text. Your profile icon in the bottom left hand corner of the screen (the main tab) shows all of your important events and more if you want it to show everything you need in your future (or past). This tab stays fixated on the screen no matter how far sideways you scroll.
 - HoloGrams™: the light-textured events that glow in the future on your graph. Holograms are inserted based on your interests and other data Spire has collected about you. You can hold down a hologram to stick it to your graph and let the app know you will be attending that event.
-- Websites that have isolated calendar events on their own will have the ability to all show up on your graph through a customizable tab.
+- Websites that have isolated calendar events on their own will have the ability to all show up on your graph through a customizable tab (or TabStore).
 - To access your past (with your FB and Twitter posts/events), you would simply need to put in a pin each time you open your past without having to individually log into your separate apps. 
 - Graph background colors are set between black and white. White (sky/sun) means you are showing events over a period of work while black (outer space/stars) means you are showing events over a period of play. 
+- The current time shows up as a flat line that blinks with two textures (between neon green and normal green).
 - 
 
 GETTING AROUND: 
 - Swipe left or right on the calendar pane (in "week" form) to show the rest of the details of your events instead of having to manually tap it and see a separate box (which you can still do to see event descriptions and other event information).
 - Drag the side of the screen quickly to view the "ribbon", which shows you a part of the future along with the today and tomorrow column (in “week” form).
-- The today column is always static on the screen, so you can scroll to the future and still see today.
-- Weekdays are permanently color coded: S = black. M = red. T = green. W = yellow. TH = blue. F = purple. SA = white. 
-- Instead of scrolling, put your thumb atop the SMTWTFS bar and slide it at a certain speed to scroll through specific far-away dates instantly. Pull your thumb all the way to the ends to rapidly scroll through months and years. It will show you "April, May, 2015, 2016" etc in the background so you know where your scrolling. To return to this week (in “week” form) swipe left and right simultaneously on the SMTWTFS bar or double tap your today column.
-- When having the Spire tab on, (and ALL of your other tabs selected), you will have an extremely cluttered graph (almost to the point of not being able to see your most important events)! To help with this, simply hold down your picture"""" until you see a slide bar and then slide it left or right to overlap the mishmash of events to help select a specific one you need to see. Or you can go to the Spire menu and press [some uninvented button] to view everything going on on the selected day on one super column.
+- The today column is always static on the screen, so you can scroll to the future or past and still see today.
+- Weekdays are permanently color coded: S = black. M = red. T = green. W = yellow. TH = blue. F = purple. SA = white. These colors show up in event details as well. Sometimes you will only see just colors to describe events (say you are seeing a lot of events on some page at once; you will see a line of colors instead of letters and numbers to give you a preview on when the event is).
+- Instead of scrolling, put your thumb atop the SMTWTFS bar, or “the weekday scroller”, and slide it at a certain speed to scroll through specific far-away dates instantly. Pull your thumb all the way to the ends to rapidly scroll through months and years. It will show you "April, May, 2015, 2016" etc in the background so you know where your scrolling. To return to this week (in “week” form) swipe left and right simultaneously on the SMTWTFS bar or double tap your today column.
+- When having the Spire tab on, (and ALL of your other tabs selected), you will have an extremely cluttered graph (almost to the point of not being able to see your most important events)! To help with viewing your graph like this, simply hold down your picture/Main Tab until you see a slide bar and then slide it left or right to overlap the mishmash of events to help select a specific one you need to see. Or you can go to the Spire menu and press [All Events This Day] to view everything going on on the selected day on one super column that spans the entire width of your screen displaying the events that are almost “weekday” sized.
 - The graph would show the same color for today beyond 12am of the next day, since you may choose to go to sleep at 2am (for TODAY, NOT tomorrow. To see the actual time for tomorrow, you would go into settings and select "show 24 hours" to see BOTH today past tomorrow's 12am AND beyond 12am of tomorrow itself).
 - While on the menu, you can scroll down with flicks instead of having to scroll-drag with.
 -On mobile, in the menu, the items take up half the screen; the other half is for descriptions of each item. (Also, for the company's convenience, surveys will sometimes show up here at the bottom). 
+- Since there is so small space on the calendar events displayed on the graph, there will be an option to have the event names "tick" (show one word then the next a second after in the same space as the previous word) so you don't have to always click the event to see the whole name/description.
+- 
 
 KEY HOME SCREEN & SYSTEM FUNCTIONS:
 - AppAbducter™: the system would "abduct" your Google, Facebook, and any other app events onto the your graph instantaneously (but it would ask for your permission first).
@@ -55,7 +58,7 @@ KEY HOME SCREEN & SYSTEM FUNCTIONS:
 - The app would blur the start/end lines on an event that has no planned start/end times and just a general time region (such as “Friday from around end of the morning to mid afternoon”).
 - Selecting an event on your graph from an email, for example, will display information about it along with a hyperlink to the email/website affiliated with the date on your graph (tap the event to see the details; the hyperlink is located at the bottom).
 - There is no such thing as "white space"! You are always going to be doing something in the future; so you are always going to see something on non-busy places on your graph (such as HoloGrams, assignments or suggested tasks provided by Spire)!
-- Profile pictures are these 5x5 squares that you can mold and sculpt edges and corners to your liking. You can even make a picture collage. This is also the icon you will see in the bottom left hand corner of your screen (the main calendar-options button).
+- Profile pictures are these 5x5 squares that you can mold and sculpt edges and corners to your liking. You can even make a picture collage. This is also the icon you will see in the bottom left hand corner of your screen (the main calendar-options button/Main Tab).
 - Tasks and reminders are shown in a different part of the menu (or above your graph by swiping down on the search bar*). Here you can simply check off or drag and drop a task onto your graph to give it a time.
 - You can also sync your current reminders from the Reminders app, for example, with the system using AppAbductor.
 - Other third party apps or companies can advertise events in your future (or wherever there is free time on your graph) via HoloGrams, which can lead to profit.
