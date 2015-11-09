@@ -3,7 +3,7 @@ Hello! Congratulations! You have found the new hiding place of the REAL Spire pr
 Thanks! Here is the latest update (nearly EVERYTHING was changed, so read CAREFULLY):
 
 
-15\11-1U (Alpha)
+15\11-5R (Alpha)
 ***WARNING: ALL CONTENT SUBJECT TO CONSTANT CHANGE***
 - Bracketed items also mean that content will change soon.
 
@@ -64,6 +64,7 @@ KEY HOME SCREEN & SYSTEM FUNCTIONS:
 - Other third party apps or companies can advertise events in your future (or wherever there is free time on your graph) via HoloGrams, which can lead to profit.
 - Spire uses a state of the art security system taking advantage of encryption techniques and other features. 
 - The app is going to change a lot years down. That’s why there is a "switch between versions layout" button in settings so you can view even the most recent updates in a previous, slightly altered older layout that has the look and feel of an older version you were used to (and still works like the latest release). 
+- Shadows: the block of time left behind when you move an event. The shadow stays for 24 hours so if you want to move the event back to its original time, it's possible.
 - 
 
 ADVANCED FUNCTIONS / AMENITIES & DESIGN:
