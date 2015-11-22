@@ -3,7 +3,7 @@ Hello! Congratulations! You have found the new hiding place of the REAL Spire pr
 Thanks! Here is the latest update (nearly EVERYTHING was changed, so read CAREFULLY):
 
 
-15\11-5R (Alpha)
+15\11-21S (Alpha)
 ***WARNING: ALL CONTENT SUBJECT TO CONSTANT CHANGE***
 - Bracketed items also mean that content will change soon.
 
@@ -43,7 +43,7 @@ GETTING AROUND:
 - When having the Spire tab on, (and ALL of your other tabs selected), you will have an extremely cluttered graph (almost to the point of not being able to see your most important events)! To help with viewing your graph like this, simply hold down your picture/Main Tab until you see a slide bar and then slide it left or right to overlap the mishmash of events to help select a specific one you need to see. Or you can go to the Spire menu and press [All Events This Day] to view everything going on on the selected day on one super column that spans the entire width of your screen displaying the events that are almost “weekday” sized.
 - The graph would show the same color for today beyond 12am of the next day, since you may choose to go to sleep at 2am (for TODAY, NOT tomorrow. To see the actual time for tomorrow, you would go into settings and select "show 24 hours" to see BOTH today past tomorrow's 12am AND beyond 12am of tomorrow itself).
 - While on the menu, you can scroll down with flicks instead of having to scroll-drag with.
--On mobile, in the menu, the items take up half the screen; the other half is for descriptions of each item. (Also, for the company's convenience, surveys will sometimes show up here at the bottom). 
+- On mobile, in the menu, the items take up half the screen; the other half is for descriptions of each item. (Also, for the company's convenience, surveys will sometimes show up here at the bottom). 
 - Since there is so small space on the calendar events displayed on the graph, there will be an option to have the event names "tick" (show one word then the next a second after in the same space as the previous word) so you don't have to always click the event to see the whole name/description.
 - 
 
@@ -51,9 +51,9 @@ KEY HOME SCREEN & SYSTEM FUNCTIONS:
 - AppAbducter™: the system would "abduct" your Google, Facebook, and any other app events onto the your graph instantaneously (but it would ask for your permission first).
 - HeadLights™: the app knows you! Since you will be putting EVERY task and event on your graph, the app knows your habits and can know your next move! When it is time to do that daunting time consuming daily task again that can mess up your cramped schedule, the app will automatically shift around nearby events/tasks as best as it can so you have enough time to do that one enjoying task, such as working on a research paper. This feature can help you manage your time to maximize daily production so you don't have to! (It will warn you when it changed something by notifying you. Once you open the app again, it will temporarily show you your OLD setup and then MOVE the events around live so you can see what it altered. You can choose to "keep" the changes or simply press “undo/leave”).
 - LifeLog™: to access your personal past events and app posts from friends, simply swipe to yesterday and beyond and type in your pin at the bottom of the screen as prompted (to see more than just your work stuff). Here you can access content such as Facebook status updates and tweets live on your own graph! tap an event/post to see details and even like/retweet posts live without having to open another application!
-- In LifeLog you can insert small squares on each day to write a memo or draw a picture. You can then press the [memo] tab filter in your past to view all of your memos! (And going into 'month' view will show all of them in lattice form!) 
+- In LifeLog you can insert small squares on each day to write a memo or draw a picture. You can then press the [memo] tab filter in your past to view all of your memos! (And going into 'month' view will show all of them in lattice form!). You can even make the squares public or share them with contacts!
 - Chamfers™: the corners of each event on the graph that signify a specific type of event (eg. Diagonal = work related, and round = play related). For personal events, you can use customized chamfers if you want a specific event to stick out on your graph.
-- SpireEd™: the system teaching assistant that is always available in the menu that you can refer to if you are having trouble with a feature on the UI. Turning this feature on will display a "( i )” next to buttons and labels that have specific functions you might not know about. 
+- SpireEd™: the system teaching assistant that is always available in the menu that you can refer to if you are having trouble with a feature on the UI. Turning this feature on will display an "( i )” next to buttons and labels that have specific functions you might not know about. 
 - GraphLearn™*: a special education feature that would look at all of your [canvas] assignments and organize when (and even how) to do them, down to the nuts and bolts of the assignment!
 - The app would blur the start/end lines on an event that has no planned start/end times and just a general time region (such as “Friday from around end of the morning to mid afternoon”).
 - Selecting an event on your graph from an email, for example, will display information about it along with a hyperlink to the email/website affiliated with the date on your graph (tap the event to see the details; the hyperlink is located at the bottom).
@@ -64,7 +64,8 @@ KEY HOME SCREEN & SYSTEM FUNCTIONS:
 - Other third party apps or companies can advertise events in your future (or wherever there is free time on your graph) via HoloGrams, which can lead to profit.
 - Spire uses a state of the art security system taking advantage of encryption techniques and other features. 
 - The app is going to change a lot years down. That’s why there is a "switch between versions layout" button in settings so you can view even the most recent updates in a previous, slightly altered older layout that has the look and feel of an older version you were used to (and still works like the latest release). 
-- Shadows: the block of time left behind when you move an event. The shadow stays for 24 hours so if you want to move the event back to its original time, it's possible.
+- Shadows: the block of time left behind when you move/delete an event from its original spot on the graph. The shadow stays for 24 hours so if you want to move the event back to its original time, it's possible. There is even a tab that lets you view JUST your Shadows!
+- TaskExplosion™: the micromanagement feature that lets you drag and drop a group of events onto an isolated graph (separate and clean from your normal graph) and rearrange them specifically so can put it back onto your normal graph with ease! This feature is excellent for dealing with a large amount of tasks in a small amount of time. Instead of letting Spire organize them (when possible, or if it can’t at all), you can do it manually. 
 - 
 
 ADVANCED FUNCTIONS / AMENITIES & DESIGN:
@@ -99,6 +100,7 @@ SYSTEM FUNCTIONS:
 - There will be a theme section in the app store where you can download display themes (even themes that look like a previous version of the OS) (similar to a bullet mentioned above).
 - SpireFly™: the communication app where you can [text your friends]. (Or the App Store?)
 - [SpireFly] also has an onboard "halt" button while typing a message to let your active friend(s) know you are still typing.
+- ForceFeed (TM): app that has flash cards and study materials that "force feeds" you information at a certain paces so that you learn it efficiently?
 - 
 
 ____________
@@ -106,7 +108,7 @@ ____________
 UNSURE FUNCTIONS (require more research/not developed entirely):
 - In "month" form, view the calendar in normal weeks and days. .
 - An essay formatting app that writes the essay, and you just put in the information/draft!
--
+- 
 
 \___________
 
