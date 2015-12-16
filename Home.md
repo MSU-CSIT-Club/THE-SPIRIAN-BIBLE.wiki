@@ -10,7 +10,7 @@ Thanks! Here is the latest update (nearly EVERYTHING was changed, so read CAREFU
  ___________
 /
 = = = S P I R E ® = = =  
-Company motto: "Your Past, Present And Future All In One™"
+Company motto: "Your Past, Present And Future All In One™” (does this go here???)
 - The Spire icon also means the “I” of innovation (and means “king” in Chinese too)! 
 
 GOAL:
