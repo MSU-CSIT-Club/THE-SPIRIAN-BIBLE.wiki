@@ -3,7 +3,9 @@ Hello! Congratulations! You have found the new hiding place of the REAL Spire pr
 Thanks! Here is the latest update (nearly EVERYTHING was changed, so read CAREFULLY):
 
 
-15\11-21S (Alpha)
+SPIRIAN BIBLE
+
+16/1-23S (Alpha)
 ***WARNING: ALL CONTENT SUBJECT TO CONSTANT CHANGE***
 - Bracketed items also mean that content will change soon.
 
@@ -18,7 +20,7 @@ To get all of the things in our lives done. Really, really fast. Spire systems e
 
 ____________
 
-~ ~ ~ S P I R I A N _ O U T L A W ™ ~ ~ ~
+~ ~ ~ S P I R I A N _ O U T L A W ™* ~ ~ ~
 App motto: “Simply Genius™*”
 The universal app for iPhone, Android and web browser.
 - The Spirian Outlaw icon is the [lower bottom of the normal Spire icon with a dot up top instead].
@@ -78,6 +80,7 @@ ADVANCED FUNCTIONS / AMENITIES & DESIGN:
 - Messages and other notifications show system boxes with a pixel-blur effect instead of a fade-away. 
 - The system uses exact square increments to show graphics on the screen such as the tabs and menu bar. (The screen ratio would be approximately, for example, 6x11 if using a smartphone.)
 - A "quote of the day” greets you upon logging in/loading the app.
+- GraphAttack(TM) if your schedule is not going according to plan or you have severely messed up your graph events, you suffer from this! 
 - 
 
 ____________
@@ -117,4 +120,4 @@ UNSURE FUNCTIONS (require more research/not developed entirely):
 
 As always, more updates soon to come… 
 
-© 2015 Zachary Prezant
+© 2008-2016 Zachary Prezant
