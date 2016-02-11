@@ -1,44 +1,48 @@
 Hello! Congratulations! You have found the new hiding place of the REAL Spire project. From now on, as impractical as this may sound, I would prefer we use THIS WIKI as the source of the project since it is easier for me to edit, though it is displaying some bullets and other things wrong. 
 
-Thanks! Here is the latest update (nearly EVERYTHING was changed, so read CAREFULLY):
+Thanks! Here is the latest update (NAMES WERE SWITCHED AROUND ALONG WITH SOME OTHER STUFF):
 
 
 SPIRIAN BIBLE
 
-16/1-23S (Alpha)
+16/2-10W (Alpha 0.0.1)
 ***WARNING: ALL CONTENT SUBJECT TO CONSTANT CHANGE***
 - Bracketed items also mean that content will change soon.
 
  ___________
 /
-= = = S P I R E ® = = =  
-Company motto: "Your Past, Present And Future All In One™” (does this go here???)
+=+=+= S P I R E ® =+=+=  
+Company motto: “Achieve Higher™” and/or “Simply Genius™” and/or “Let’s Do Stuff™"
 - The Spire icon also means the “I” of innovation (and means “king” in Chinese too)! 
 
-GOAL:
-To get all of the things in our lives done. Really, really fast. Spire systems eliminate the use of other task managing apps/paper agendas and puts them all in one place so that your tasks and schedule work with everyone in your life!
+COMPANY GOAL:
+[To incorporate innovation in everyone’s lives by developing software and hardware for people to use]
 
 ____________
 
-~ ~ ~ S P I R I A N _ O U T L A W ™* ~ ~ ~
-App motto: “Simply Genius™*”
+~ ~ ~ S P I R E ™* ~ ~ ~ [Still might be called “Spirian Outlaw, or at least another feature will be…]
+App motto: "Your Past, Present And Future All In One™”
 The universal app for iPhone, Android and web browser.
-- The Spirian Outlaw icon is the [lower bottom of the normal Spire icon with a dot up top instead].
+- The app icon is a yellow “I” in a circle separated into orange and red quarters, with a brown background.
+- The lighter version of the app [Spire Lite?]’s icon is the lower bottom of the normal Spire icon with a dot up top instead, which is blue and pink.
+
+APP GOAL:
+[To get all of the things in our lives done. Really, really fast. Spire systems eliminate the use of other task managing apps/paper agendas and puts them all in one place so that your tasks and schedule work with everyone in your life!]
 
 HOME SCREEN BASICS (on iPhone/Android/browser):
 - GraphCal™: the revolutionary calendar UI of the future. Your device will signal you when an event is minutes ahead, so you don’t need to check every time. 
 - GraphShare™: Share your schedule with friends instantly. You can choose whether to show specifically what your up to at a specific point in time (“Naked”) or choose just to show "busy" at that point in time (“Personal”).
-- EventTabs™: filter your events shown on your screen with EventTabs and find new tabs from Spire or other websites (with pages containing calendar events) in the TabStore™ to add to your list to organize events you want to attend in the future. Tabs that are from apps will show up as the actual app icon, and webpages will appear either as the webpage icon or plain text. Your profile icon in the bottom left hand corner of the screen (the main tab) shows all of your important events and more if you want it to show everything you need in your future (or past). This tab stays fixated on the screen no matter how far sideways you scroll.
-- HoloGrams™: the light-textured events that glow in the future on your graph. Holograms are inserted based on your interests and other data Spire has collected about you. You can hold down a hologram to stick it to your graph and let the app know you will be attending that event.
+- EventTabs™: filter your events shown on your screen with EventTabs and find new tabs from Spire or other websites (with pages containing calendar events) in the TabStore™ to add to your list to organize events you want to attend in the future. Tabs that are from apps will show up as the actual app icon, and webpages will appear either as the webpage icon or plain text. Your profile icon in the bottom left hand corner of the screen (the main tab) shows all of your important events, system events and more if you want it to show everything you need in your future (or past). This tab stays fixated on the screen no matter how far sideways you scroll the tabs.
+- HoloGrams™: the light-textured events that glow in the future on your graph. Holograms are inserted based on your interests and other data Spire has collected about you. You can hold down a hologram to stick it to your graph and let the app know you will be attending that event. This feature gets better and more accurate the more you use Spire.
 - Websites that have isolated calendar events on their own will have the ability to all show up on your graph through a customizable tab (or TabStore).
-- To access your past (with your FB and Twitter posts/events), you would simply need to put in a pin each time you open your past without having to individually log into your separate apps. 
-- Graph background colors are set between black and white. White (sky/sun) means you are showing events over a period of work while black (outer space/stars) means you are showing events over a period of play. 
-- The current time shows up as a flat line that blinks with two textures (between neon green and normal green).
+- To access your past (with your FB and Twitter posts/events), you would simply need to put in a pin each time you open your past without having to individually log into your separate apps. (Your apps would already be logged in; using a pin is just a source of extra data protection).
+- Graph background colors are set between black and white. White (sky/sun) means you are showing events over a period of work while black (outer space/stars) means you are showing events over a period of play. Don’t think it’s the other way around like it’s day and night; it’s the opposite!
+- The current time shows up as a flat checkerboard line that blinks with two textures (between neon green and normal green).
 - 
 
 GETTING AROUND: 
 - Swipe left or right on the calendar pane (in "week" form) to show the rest of the details of your events instead of having to manually tap it and see a separate box (which you can still do to see event descriptions and other event information).
-- Drag the side of the screen quickly to view the "ribbon", which shows you a part of the future along with the today and tomorrow column (in “week” form).
+- Drag the right side of the screen quickly to view the "ribbon", which shows you a part of the future along with the today and tomorrow column (in “week” form).
 - The today column is always static on the screen, so you can scroll to the future or past and still see today.
 - Weekdays are permanently color coded: S = black. M = red. T = green. W = yellow. TH = blue. F = purple. SA = white. These colors show up in event details as well. Sometimes you will only see just colors to describe events (say you are seeing a lot of events on some page at once; you will see a line of colors instead of letters and numbers to give you a preview on when the event is).
 - Instead of scrolling, put your thumb atop the SMTWTFS bar, or “the weekday scroller”, and slide it at a certain speed to scroll through specific far-away dates instantly. Pull your thumb all the way to the ends to rapidly scroll through months and years. It will show you "April, May, 2015, 2016" etc in the background so you know where your scrolling. To return to this week (in “week” form) swipe left and right simultaneously on the SMTWTFS bar or double tap your today column.
@@ -46,7 +50,7 @@ GETTING AROUND:
 - The graph would show the same color for today beyond 12am of the next day, since you may choose to go to sleep at 2am (for TODAY, NOT tomorrow. To see the actual time for tomorrow, you would go into settings and select "show 24 hours" to see BOTH today past tomorrow's 12am AND beyond 12am of tomorrow itself).
 - While on the menu, you can scroll down with flicks instead of having to scroll-drag with.
 - On mobile, in the menu, the items take up half the screen; the other half is for descriptions of each item. (Also, for the company's convenience, surveys will sometimes show up here at the bottom). 
-- Since there is so small space on the calendar events displayed on the graph, there will be an option to have the event names "tick" (show one word then the next a second after in the same space as the previous word) so you don't have to always click the event to see the whole name/description.
+- Since there is so small space on the calendar events displayed on the graph, there will be an option to have the event names "tick" (show one word then the next a second after in the same space as the previous word) so you don't have to always click the event to see the whole name/description. [unless you want it to show the event text vertically if the event block is long enough).
 - 
 
 KEY HOME SCREEN & SYSTEM FUNCTIONS:
@@ -111,6 +115,7 @@ ____________
 UNSURE FUNCTIONS (require more research/not developed entirely):
 - In "month" form, view the calendar in normal weeks and days. .
 - An essay formatting app that writes the essay, and you just put in the information/draft!
+- a special orange processing box that can be hooked up alongside your desktop for extra processing power
 - 
 
 \___________
